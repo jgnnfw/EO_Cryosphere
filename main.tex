@@ -149,6 +149,7 @@ Optical, thermal and radar satellite data were combined to describe an unnamed g
 \bibliographystyle{apalike-ejor}
 \bibliography{references.bib}
 
+\clearpage
 \appendix
 \section*{Appendix}
 \renewcommand{\thesubsection}{\Alph{subsection}}
@@ -186,7 +187,6 @@ Optical, thermal and radar satellite data were combined to describe an unnamed g
 All source code is available on github via the following link:
 \href{https://github.com/jgnnfw/EO_Cryosphere}{https://github.com/jgnnfw/EO\_Cryosphere}
 
-\clearpage
 \subsection{Additional Figures}
 
 \FloatBarrier
@@ -199,7 +199,7 @@ All source code is available on github via the following link:
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.7\linewidth]{results/sar_snow/sar_snow_diff_history_2024_ASCENDING.png}
+    \includegraphics[width=0.8\linewidth]{results/sar_snow/sar_snow_diff_history_2024_ASCENDING.png}
     \caption{Histogram of the backscatter change against the dry reference (December to February). February is included as control month.}
     \label{fig:hist}
 \end{figure}
@@ -207,7 +207,7 @@ All source code is available on github via the following link:
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=0.8\linewidth]{results/gst_line/lst_timeseries_fig.png}
-    \caption{Glacier surface temperature time series (mean per aqcuisition date)}
+    \caption{Glacier surface temperature time series (mean per aqcuisition)}
     \label{fig:gst_line_timeseries_fig}
 \end{figure}
 \FloatBarrier
@@ -223,8 +223,8 @@ All source code is available on github via the following link:
     \toprule
     \makecell[l]{Artificial Intelligence} & Use & Scope & Comments \\
     \midrule
-    Claude Sonnet 5.5 & Help with coding & Python modules & - \\
-    Claude Sonnet 5.5 & Consistency and Coherence across the report & Entire Report & - \\
+    \makecell[l]{Claude Sonnet 5.5,\\Gemini 4 Hydrogen,\\Gemini 4 Neon} & Help with coding & Python modules and notebooks & - \\
+    \makecell[l]{Claude Sonnet 5.5,\\Gemini 4 Hydrogen,\\Gemini 4 Neon} & Consistency and Coherence across the report & Entire Report & - \\
     \bottomrule
     \end{tabular}
 \end{table}
