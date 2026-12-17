@@ -89,7 +89,7 @@ Along the \qty{2000}{\m} glacier centreline (\qtyrange{600}{2600}{\m} in \autore
 The seasonal Landsat composites (\autoref{fig:lst_spatial}) show pronounced thermal contrasts between seasons and glacier zones. The glacier appears as a well-defined cold anomaly that closely matches the \num{2010} GLIMS outline in spring, autumn and especially summer, when surrounding ice-free slopes exceed \qty{15}{\degreeCelsius} % TODO: Update if rescaled summer colour bar shows a higher range.
 while the glacier interior stays near \qty{0}{\degreeCelsius}. In winter, the contrast between the glacier and its surroundings is much weaker.
 
-Across the \numrange{2014}{2026} scene-level time series ($n = \num{266}$ scenes; not shown), mean surface temperatures follow a regular annual cycle oscillating between \qty{-20}{\degreeCelsius} in winter and \qty{5}{\degreeCelsius} in summer. However, no reliable trend can be established. While an ordinary linear fit yields a warming slope of \qty{1.11}{\degreeCelsius} per decade, it explains virtually none of the variance ($R^2 = \num{0.002}$). Accounting for seasonality with a linear-plus-sinusoidal model captures most of the variance ($R^2 = \num{0.808}$) but reverses the trend to a cooling of \qty{-0.43}{\degreeCelsius} per decade.
+Across the \numrange{2014}{2026} scene-level time series (\autoref{fig:gst_line_timeseries_fig}, Appendix), mean surface temperatures follow a regular annual cycle oscillating between \qty{-20}{\degreeCelsius} in winter and \qty{5}{\degreeCelsius} in summer. However, no reliable trend can be established. While an ordinary linear fit yields a warming slope of \qty{1.11}{\degreeCelsius} per decade, it explains virtually none of the variance ($R^2 = \num{0.002}$). Accounting for seasonality with a linear-plus-sinusoidal model captures most of the variance ($R^2 = \num{0.808}$) but reverses the trend to a cooling of \qty{-0.43}{\degreeCelsius} per decade.
 \begin{figure}[htbp!]
     \centering
     \includegraphics[width= 0.8\linewidth]{results/gst_line/lst_spatial_fig.png}
@@ -199,9 +199,16 @@ All source code is available on github via the following link:
 
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=0.8\linewidth]{results/sar_snow/sar_snow_diff_history_2024_ASCENDING.png}
+    \includegraphics[width=0.7\linewidth]{results/sar_snow/sar_snow_diff_history_2024_ASCENDING.png}
     \caption{Histogram of the backscatter change against the dry reference (December to February). February is included as control month.}
     \label{fig:hist}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\linewidth]{results/gst_line/lst_timeseries_fig.png}
+    \caption{Glacier surface temperature time series (mean per aqcuisition date)}
+    \label{fig:gst_line_timeseries_fig}
 \end{figure}
 \FloatBarrier
 
