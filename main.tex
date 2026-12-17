@@ -52,7 +52,7 @@ In contrast to the tight polygon used for the glacier area, the rectangular AOI 
 Clouds, cloud shadows and scenes with more than 60\% cloud coverage were masked using the Landsat QA-PIXEL quality band prior to compositing. Raw digital numbers (DN) were converted to degrees Celsius using the product scale factor and Kelvin offset ($\mathrm{LST} = \mathrm{DN} \times \num{0.00341802} + \qty{149.0}{\kelvin} - \qty{273.15}{\kelvin}$). Daytime scenes from \numrange{2015}{2026} were grouped into the four meteorological seasons (DJF, MAM, JJA, SON) to generate multi-year seasonal mean composites. To test for inter-annual trends across \numrange{2015}{2026}, scene-level mean temperatures were also fitted with linear and linear-plus-sinusoidal regression models across three spatial masks (rectangular AOI, tight AOI, and GLIMS outline intersected with the tight AOI). To examine temperature gradients along the glacier, a hand-drawn south--north transect along the glacier centre was defined ($\sim$\ang{81.776}\,E, \ang{30.195}\,N to \ang{30.226}\,N), and seasonal mean temperatures were sampled along this line at \qty{150}{\m} intervals.
 
 \subsection{Classifying wet snow}
-The C-band SAR mission Sentinel-1 was used, which records through clouds and in darkness. The images have a pixel spacing of \qty{10}{\m} and a revisit time of \qtyrange{6}{12}{\day} per orbit direction (ascending and descending). Dry snow is almost transparent to C-band radar, so the backscatter stays close to that of the surface below. However, liquid water absorbs the signal and clearly lowers the backscatter \citep{nagler_retrieval_2000}. Wet snow is therefore identified by comparing each image with a dry reference.
+The C-band SAR mission Sentinel-1 was used, which records through clouds and in darkness \citep{europaische_unionesacopernicus_sentinel-1_2014}. The images have a pixel spacing of \qty{10}{\m} and a revisit time of \qtyrange{6}{12}{\day} per orbit direction (ascending and descending). Dry snow is almost transparent to C-band radar, so the backscatter stays close to that of the surface below. However, liquid water absorbs the signal and clearly lowers the backscatter \citep{nagler_retrieval_2000}. Wet snow is therefore identified by comparing each image with a dry reference.
 
 In GEE, VV-polarised scenes of the AOI from \numrange{2017}{2025}  were used. The analyzed seasons each cover December to July. Ascending and descending orbits were processed separately, with typically around \num{25} dates per season and orbit. For each pixel, the dry reference is the median backscatter of December to February. The change is the scene value minus the reference in \unit{\dB}, which equals the ratio of the two images. Pixels with a change of \qty{-2}{\dB} or lower were classified as wet. This empirical threshold is widely used \citep{nagler_advancements_2016, lund_interpreting_2022} and is also one of the constant values (\qtylist{-2;-3}{\dB}) reported for a Himalayan basin \citep{snapir_method_2019}.
 
@@ -213,7 +213,7 @@ All source code is available on github via the following link:
     \toprule
     \makecell[l]{Artificial Intelligence} & Use & Scope & Comments \\
     \midrule
-    Claude Sonnet 5.5 & Help with coding & Python modules & \href{https://claude.ai/share/8e2d447e-3fdb-4f93-a751-2df9f7116bd0}{Example chat link} \\
+    Claude Sonnet 5.5 & Help with coding & Python modules & - \\
     Claude Sonnet 5.5 & Consistency and Coherence across the report & Entire Report & - \\
     \bottomrule
     \end{tabular}
